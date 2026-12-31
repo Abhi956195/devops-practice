@@ -19,7 +19,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\WebApi.Api\WebApi.Api.csproj" />
+    <ProjectReference Include="..\webApi.Api\webApi.Api.csproj" />
   </ItemGroup>
 
 </Project>
